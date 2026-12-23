@@ -10,7 +10,7 @@
 
 ### 方式一：一键安装到通用 Agent Skills 目录（推荐）
 ```bash
-git clone https://github.com/newdvn/arc-launch-video.git ~/.agents/skills/arc-launch-video
+git clone https://github.com/Newdvn2025/arc-launch-video.git ~/.agents/skills/arc-launch-video
 ```
 
 ### 方式二：按你使用的客户端分别安装
