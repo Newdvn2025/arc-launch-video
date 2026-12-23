@@ -1,0 +1,32 @@
+{
+  "projectTitle": "城市的弧度",
+  "subtitleEn": "THE CURVES OF THE CITY",
+  "geometryMode": "arc",
+  "fps": 30,
+  "showGuide": false,
+  "audioPath": "demo_master.wav",
+  "opening": {
+    "enabled": true,
+    "skin": "codex",
+    "appName": "Codex",
+    "greeting": "我们开始吧",
+    "modelFrom": "GPT-6.2 Astra",
+    "modelTo": "GPT-6.3 Astra",
+    "tierFrom": "轻度",
+    "tierMid": "高",
+    "tierMax": "Ultra",
+    "promptText": "参考Anthropic官方宣传片，帮我做一支《城市的弧度》，用一道弧线串起整座城。",
+    "videoCardTitle": "城市的弧度.mp4"
+  },
+  "shots": [
+    { "index": 1, "titleZh": "晨光初现", "titleEn": "DAWN HORIZON", "durationSec": 0.67, "mediaType": "image", "demoBg": "#0f172a", "demoArcColor": "#f97316" },
+    { "index": 2, "titleZh": "古桥飞虹", "titleEn": "STONE ARCH BRIDGE", "durationSec": 0.63, "mediaType": "image", "demoBg": "#1e293b", "demoArcColor": "#0ea5e9" },
+    { "index": 3, "titleZh": "青瓦飞檐", "titleEn": "ROOF EAVES", "durationSec": 0.63, "mediaType": "image", "demoBg": "#27272a", "demoArcColor": "#a1a1aa" },
+    { "index": 4, "titleZh": "非遗剪纸", "titleEn": "PAPER CUTTING", "durationSec": 0.60, "mediaType": "image", "demoBg": "#fef3c7", "demoArcColor": "#dc2626", "textTheme": "dark" },
+    { "index": 5, "titleZh": "瓷器釉面", "titleEn": "CELADON GLAZE", "durationSec": 0.57, "mediaType": "image", "demoBg": "#022c22", "demoArcColor": "#10b981" },
+    { "index": 6, "titleZh": "烟火蒸笼", "titleEn": "BAMBOO STEAMER", "durationSec": 0.53, "mediaType": "image", "demoBg": "#450a0a", "demoArcColor": "#f59e0b" },
+    { "index": 7, "titleZh": "芯片晶圆", "titleEn": "SILICON WAFER", "durationSec": 0.43, "mediaType": "image", "demoBg": "#020617", "demoArcColor": "#38bdf8" },
+    { "index": 8, "titleZh": "璀璨烟火", "titleEn": "NIGHT FIREWORKS", "durationSec": 0.37, "mediaType": "image", "demoBg": "#1e1b4b", "demoArcColor": "#e879f9" },
+    { "index": 9, "titleZh": "城市的弧度", "titleEn": "THE CURVES OF THE CITY", "durationSec": 2.40, "mediaType": "image", "demoBg": "#09090b", "demoArcColor": "#38bdf8" }
+  ]
+}

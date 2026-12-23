@@ -1,0 +1,53 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "ArcLaunchVideoStoryboard",
+  "type": "object",
+  "required": ["projectTitle", "subtitleEn", "geometryMode", "beatTemplate", "opening", "shots"],
+  "properties": {
+    "projectTitle": { "type": "string", "description": "主标题，如：成都的弧度" },
+    "subtitleEn": { "type": "string", "description": "英文副标题，如：THE CURVE OF CHENGDU" },
+    "geometryMode": { "enum": ["arc", "metaphor_arc", "axis_spine", "y_split"] },
+    "beatTemplate": { "enum": ["opus_5_5_standard", "chengdu_meta_opening", "metaphor_pairs"] },
+    "fps": { "type": "integer", "default": 30 },
+    "showGuide": { "type": "boolean", "default": false, "description": "在 Remotion 预览中开关几何对齐辅助线" },
+    "audioPath": { "type": "string", "description": "相对 public/ 的音轨路径，如 project/audio/master_track.wav" },
+    "opening": {
+      "type": "object",
+      "properties": {
+        "enabled": { "type": "boolean", "default": true },
+        "skin": { "enum": ["codex", "claude-code", "antigravity"], "default": "codex" },
+        "appName": { "type": "string", "default": "Codex" },
+        "greeting": { "type": "string", "default": "我们开始吧" },
+        "modelFrom": { "type": "string", "default": "GPT-6.2 Astra" },
+        "modelTo": { "type": "string", "default": "GPT-6.3 Astra" },
+        "tierFrom": { "type": "string", "default": "轻度" },
+        "tierMid": { "type": "string", "default": "高" },
+        "tierMax": { "type": "string", "default": "Ultra" },
+        "promptText": { "type": "string" },
+        "videoCardTitle": { "type": "string", "default": "成片预览.mp4" },
+        "firstShotAsset": { "type": "string", "description": "开场卡片放大后铺满全屏的首镜素材路径" }
+      }
+    },
+    "shots": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["index", "titleZh", "titleEn", "durationSec", "mediaType", "asset", "imagePrompt"],
+        "properties": {
+          "index": { "type": "integer" },
+          "quadrant": { "type": "string" },
+          "titleZh": { "type": "string" },
+          "titleEn": { "type": "string" },
+          "durationSec": { "type": "number" },
+          "mediaType": { "enum": ["image", "video"] },
+          "asset": { "type": "string", "description": "相对 public/ 的素材路径，如 project/assets/01.jpg" },
+          "offsetY": { "type": "number", "default": 0, "description": "微调垂直对齐像素（正值下移，负值上移）" },
+          "scale": { "type": "number", "default": 1.0, "description": "微调缩放比例" },
+          "textTheme": { "enum": ["light", "dark"], "default": "light" },
+          "imagePrompt": { "type": "string" },
+          "videoPrompt": { "type": "string" }
+        }
+      }
+    }
+  }
+}
